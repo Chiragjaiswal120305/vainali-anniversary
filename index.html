@@ -1,0 +1,1232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<meta name="description" content="A special anniversary surprise made with love for Vainali.">
+<title>Forever & Always | Vainali ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #e8799e;
+  --deep: #a83d69;
+  --rose: #f8dce7;
+  --cream: #fff9f7;
+  --text: #543442;
+  --muted: #977785;
+  --white: #ffffff;
+  --shadow: 0 15px 50px rgba(168,61,105,.10);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: #f5b9d0;
+  color: #76304f;
+}
+
+/* Navigation */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  padding: 15px clamp(16px, 5vw, 75px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255,249,247,.88);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid #f5dce6;
+}
+
+.logo {
+  font-family: 'Great Vibes', cursive;
+  color: var(--deep);
+  font-size: 30px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 3vw, 30px);
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--pink);
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: 0;
+  font-size: 27px;
+  color: var(--deep);
+}
+
+/* Common */
+
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
+.section {
+  padding: clamp(65px, 10vw, 110px) 0;
+}
+
+.section-label {
+  color: var(--pink);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 13px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 5vw, 48px);
+  color: var(--deep);
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.section-desc {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Hero */
+
+.hero {
+  min-height: 100svh;
+  min-height: 100vh;
+  padding: 120px 20px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 10% 15%, #fff 0%, transparent 35%),
+    radial-gradient(ellipse at 90% 90%, #f8c4d8 0%, transparent 45%),
+    linear-gradient(140deg, #fff5f5, #fce3ed 50%, #fff8f4);
+}
+
+.hero::before, .hero::after {
+  content: "✿";
+  position: absolute;
+  color: rgba(207,106,145,.14);
+  font-size: clamp(120px, 25vw, 300px);
+  z-index: -1;
+}
+
+.hero::before {
+  top: 8%;
+  left: -5%;
+}
+
+.hero::after {
+  bottom: 0;
+  right: -5%;
+}
+
+.hero-content {
+  max-width: 850px;
+  animation: enter 1.2s ease both;
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid #eeb7ca;
+  border-radius: 40px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--deep);
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.hero-heart {
+  font-size: clamp(40px, 8vw, 65px);
+  animation: pulse 1.6s infinite;
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(80px, 16vw, 155px);
+  color: #bd547c;
+  line-height: 1.1;
+  text-shadow: 0 10px 30px #d987a533;
+}
+
+.hero h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(17px, 3vw, 25px);
+  margin-top: 12px;
+}
+
+.hero p {
+  color: var(--muted);
+  margin: 20px auto 30px;
+  max-width: 500px;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.primary-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  padding: 15px 30px;
+  border-radius: 50px;
+  color: white;
+  background: linear-gradient(120deg, #e8799e, #b74775);
+  box-shadow: 0 10px 25px #c45b853b;
+  transition: .3s;
+}
+
+.primary-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px #c45b8555;
+}
+
+.scroll-note {
+  position: absolute;
+  bottom: 25px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #a66c83;
+}
+
+/* Intro */
+
+.intro {
+  background: white;
+}
+
+.intro-card {
+  max-width: 780px;
+  margin: 35px auto 0;
+  padding: clamp(25px, 6vw, 55px);
+  background: #fff8fa;
+  border: 1px solid #f7dfe8;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.intro-card .big-quote {
+  font-family: 'Great Vibes', cursive;
+  font-size: 45px;
+  color: var(--pink);
+  margin-bottom: 15px;
+}
+
+.intro-card p {
+  line-height: 2;
+  color: #765663;
+  font-size: 15px;
+}
+
+/* Countdown */
+
+.countdown-section {
+  background: linear-gradient(135deg, #fff0f5, #fce1eb);
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  max-width: 650px;
+  margin: 35px auto 20px;
+}
+
+.time-card {
+  background: rgba(255,255,255,.85);
+  padding: 25px 10px;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.time-card strong {
+  display: block;
+  font-size: clamp(25px, 5vw, 42px);
+  color: var(--deep);
+  font-family: 'Playfair Display', serif;
+}
+
+.time-card span {
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.countdown-note {
+  color: var(--deep);
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+  margin-top: 25px;
+}
+
+/* Timeline */
+
+.timeline {
+  max-width: 700px;
+  margin: 45px auto 0;
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  background: #f0c2d3;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  width: 50%;
+  padding: 15px 30px;
+  position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+  text-align: right;
+}
+
+.timeline-item:nth-child(even) {
+  margin-left: 50%;
+  text-align: left;
+}
+
+.timeline-item::after {
+  content: "❤";
+  position: absolute;
+  top: 25px;
+  right: -12px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: white;
+  color: var(--pink);
+  font-size: 12px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 0 5px #fce7ef;
+}
+
+.timeline-item:nth-child(even)::after {
+  left: -12px;
+}
+
+.timeline-card {
+  padding: 20px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+.timeline-card h3 {
+  color: var(--deep);
+  margin-bottom: 8px;
+  font-family: 'Playfair Display', serif;
+}
+
+.timeline-card p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+/* Gallery */
+
+.gallery-section {
+  background: white;
+}
+
+.upload-area {
+  margin: 30px auto;
+  max-width: 500px;
+  padding: 25px;
+  border: 2px dashed #e9a7bf;
+  border-radius: 20px;
+  background: #fff8fa;
+}
+
+.upload-area p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.upload-area input {
+  width: 100%;
+  font-size: 13px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.photo-card {
+  padding: 10px 10px 20px;
+  background: #fff8fa;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  transition: .3s;
+  min-width: 0;
+}
+
+.photo-card:hover {
+  transform: translateY(-7px) rotate(-1deg);
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 10px;
+  background: #f8e7ee;
+}
+
+.photo-card p {
+  margin-top: 13px;
+  font-family: 'Playfair Display', serif;
+  color: var(--deep);
+  text-align: center;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* Letter */
+
+.letter-section {
+  background: linear-gradient(145deg, #fff5f7, #fbe3ec);
+}
+
+.envelope {
+  max-width: 650px;
+  margin: 35px auto;
+  background: white;
+  border-radius: 25px;
+  box-shadow: var(--shadow);
+  padding: clamp(25px, 6vw, 55px);
+}
+
+.letter-icon {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+.letter-content {
+  display: none;
+  margin-top: 25px;
+  padding: 25px;
+  background: #fff7fa;
+  border-radius: 16px;
+  text-align: left;
+  animation: enter .8s ease;
+}
+
+.letter-content h3 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 38px;
+  color: var(--deep);
+  margin-bottom: 15px;
+}
+
+.letter-content p {
+  font-size: 14px;
+  line-height: 2;
+  color: #765663;
+  margin-bottom: 15px;
+}
+
+.signature {
+  text-align: right;
+  font-family: 'Great Vibes', cursive;
+  color: var(--deep);
+  font-size: 32px;
+}
+
+/* Final surprise */
+
+.surprise-section {
+  background: #fff;
+}
+
+.surprise-card {
+  max-width: 700px;
+  margin: 35px auto;
+  padding: clamp(30px, 7vw, 65px) 20px;
+  background: linear-gradient(135deg, #fbe2eb, #fff4f7);
+  border-radius: 30px;
+  box-shadow: var(--shadow);
+}
+
+.gift {
+  font-size: 75px;
+  margin-bottom: 20px;
+  animation: pulse 1.8s infinite;
+}
+
+.final-message {
+  display: none;
+  margin-top: 30px;
+  animation: enter 1s ease;
+}
+
+.final-message h3 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(45px, 9vw, 75px);
+  color: var(--deep);
+}
+
+.final-message p {
+  line-height: 2;
+  color: #765663;
+  margin-top: 15px;
+}
+
+/* Footer */
+
+footer {
+  padding: 50px 20px;
+  background: #f3d1df;
+  text-align: center;
+}
+
+footer h2 {
+  font-family: 'Great Vibes', cursive;
+  color: var(--deep);
+  font-size: 42px;
+}
+
+footer p {
+  font-size: 12px;
+  color: #87596e;
+  margin-top: 10px;
+}
+
+/* Animations */
+
+@keyframes pulse {
+  50% { transform: scale(1.15); }
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: -30px;
+  pointer-events: none;
+  z-index: 150;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Tablet */
+
+@media(max-width: 850px) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+}
+
+/* Mobile */
+
+@media(max-width: 600px) {
+  .navbar {
+    padding: 12px 18px;
+  }
+
+  .logo {
+    font-size: 27px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: rgba(255,249,247,.98);
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 10px 20px #0000000c;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .hero {
+    padding-top: 100px;
+  }
+
+  .countdown {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 350px;
+  }
+
+  .time-card {
+    padding: 20px 8px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .photo-card {
+    padding: 7px 7px 13px;
+  }
+
+  .timeline::before {
+    left: 10px;
+  }
+
+  .timeline-item,
+  .timeline-item:nth-child(even) {
+    width: 100%;
+    margin-left: 0;
+    padding: 12px 0 12px 35px;
+    text-align: left;
+  }
+
+  .timeline-item::after,
+  .timeline-item:nth-child(even)::after {
+    left: -1px;
+    right: auto;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+}
+
+/* Very small screens */
+
+@media(max-width: 350px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 75px;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="logo">For Vainali ♡</div>
+
+  <button class="menu-toggle" id="menuToggle"
+    aria-label="Open navigation" aria-expanded="false">
+    ☰
+  </button>
+
+  <div class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#story">Our Story</a>
+    <a href="#countdown">Countdown</a>
+    <a href="#gallery">Memories</a>
+    <a href="#letter">Love Letter</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">A little world made for you</div>
+
+    <div class="hero-heart">♡</div>
+
+    <h1>Vainali</h1>
+
+    <h2>My Favourite Person, My Forever Love.</h2>
+
+    <p>
+      In a world full of billions of people,
+      my heart found its favourite person.
+      And that person is you. ❤️
+    </p>
+
+    <button class="primary-btn" onclick="goTo('story')">
+      Discover Our Story ♡
+    </button>
+  </div>
+
+  <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
+</header>
+
+<!-- INTRO -->
+<section class="section intro" id="story">
+  <div class="container center reveal">
+
+    <div class="section-label">A message for you</div>
+    <h2 class="section-title">To My Dearest Vainali</h2>
+
+    <p class="section-desc">
+      Some moments become memories.
+      Some people become special.
+      And some people become your entire world.
+    </p>
+
+    <div class="intro-card">
+      <div class="big-quote">"You are my favourite hello."</div>
+
+      <p>
+        I don't need a perfect world.
+        I just need little moments with you.
+
+        Your smile makes ordinary days special.
+        Your happiness makes my heart happy.
+
+        Thank you for being a beautiful part
+        of my life. Every moment with you
+        is something I want to treasure forever.
+
+        <br><br>
+        This little website is just a small way
+        of saying how much you mean to me.
+        💗
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="section countdown-section" id="countdown">
+  <div class="container center reveal">
+
+    <div class="section-label">A date to remember</div>
+    <h2 class="section-title">Our Special Day</h2>
+
+    <p class="section-desc">
+      Every second brings us closer to another beautiful memory.
+    </p>
+
+    <div class="countdown" id="countdownBoxes">
+      <div class="time-card">
+        <strong id="days">00</strong>
+        <span>Days</span>
+      </div>
+
+      <div class="time-card">
+        <strong id="hours">00</strong>
+        <span>Hours</span>
+      </div>
+
+      <div class="time-card">
+        <strong id="minutes">00</strong>
+        <span>Minutes</span>
+      </div>
+
+      <div class="time-card">
+        <strong id="seconds">00</strong>
+        <span>Seconds</span>
+      </div>
+    </div>
+
+    <div class="countdown-note" id="countdownNote">
+      10 December 2026 ♡
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section">
+  <div class="container center reveal">
+    <div class="section-label">Our journey</div>
+    <h2 class="section-title">Little Things, Big Memories</h2>
+    <p class="section-desc">
+      Every beautiful story is made of little moments.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-card">
+          <h3>Our Beginning 🌸</h3>
+          <p>
+            The beginning of something that became
+            so special to my heart.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-card">
+          <h3>Our Beautiful Moments 💕</h3>
+          <p>
+            Every conversation, every smile
+            and every little memory.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-card">
+          <h3>Our Happiness 🌷</h3>
+          <p>
+            The little moments that make
+            everything worth it.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-card">
+          <h3>Forever Begins ♾️</h3>
+          <p>
+            More memories to create,
+            more smiles to share.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-section" id="gallery">
+  <div class="container center reveal">
+
+    <div class="section-label">Our photo album</div>
+    <h2 class="section-title">Memories With You</h2>
+
+    <p class="section-desc">
+      Because every picture tells a beautiful story.
+    </p>
+
+    
+    
+<div class="gallery" id="galleryGrid">
+
+  <div class="photo-card">
+    <img src="WhatsApp Image 2026-12-09 at 17.34.44.jpeg" alt="Our first memory">
+    <p>Our Beautiful Beginning ❤️</p>
+  </div>
+
+  <div class="photo-card">
+    <img src="IMG-20260114-WA0016.jpg" alt="Our special moment">
+    <p>My Favourite Person 💗</p>
+  </div>
+
+  <div class="photo-card">
+    <img src="IMG-20260114-WA0021.jpg" alt="Our happy memories">
+    <p>Your Beautiful Smile 🌸</p>
+  </div>
+
+  <div class="photo-card">
+    <img src="IMG20260201194655.jpg" alt="Our lovely memory">
+    <p>Moments To Remember 💕</p>
+  </div>
+
+  <div class="photo-card">
+    <img src="IMG_1173.jpg" alt="Our special memories">
+    <p>Forever Together 🌹</p>
+  </div>
+
+  <div class="photo-card">
+    <img src="Snapchat-188354520.jpg" alt="Our future together">
+    <p>My Forever Love ♾️</p>
+  </div>
+
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LETTER -->
+<section class="section letter-section" id="letter">
+  <div class="container center reveal">
+
+    <div class="section-label">Something from my heart</div>
+    <h2 class="section-title">A Letter For You</h2>
+
+    <div class="envelope">
+      <div class="letter-icon">💌</div>
+
+      <h3 style="font-family:'Playfair Display',serif;color:#a83d69;">
+        A little letter, a lot of love.
+      </h3>
+
+      <p class="section-desc" style="margin:15px 0 25px;">
+        I have something special to tell you.
+      </p>
+
+      <button class="primary-btn" id="letterButton"
+        onclick="openLetter()">
+        Open My Letter 💗
+      </button>
+
+      <div class="letter-content" id="letterContent">
+        <h3>My Dear Vainali,</h3>
+
+        <p>
+          Sometimes words are not enough to explain
+          what someone means to you.
+          But today I want to try.
+        </p>
+
+        <p>
+          You are one of the most beautiful parts
+          of my life. Your smile, your presence,
+          your little habits and everything about you
+          make you so special.
+        </p>
+
+        <p>
+          I cannot promise that every day will be
+          perfect, but I can promise that I will
+          keep choosing you, appreciating you
+          and making beautiful memories with you.
+        </p>
+
+        <p>
+          Thank you for being my favourite person.
+          I hope our story keeps getting more
+          beautiful with every passing year.
+        </p>
+
+        <p class="signature">
+          Always yours, ❤️
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL SURPRISE -->
+<section class="section surprise-section">
+  <div class="container center reveal">
+
+    <div class="section-label">One last thing</div>
+    <h2 class="section-title">A Special Surprise</h2>
+
+    <div class="surprise-card">
+
+      <div class="gift">🎁</div>
+
+      <h3 style="font-family:'Playfair Display',serif;color:#a83d69;">
+        Vainali, this is just for you.
+      </h3>
+
+      <p class="section-desc" style="margin:15px 0 25px;">
+        There is one more little message waiting for you.
+      </p>
+
+      <button class="primary-btn" id="surpriseButton"
+        onclick="showFinalMessage()">
+        Reveal My Surprise ❤️
+      </button>
+
+      <div class="final-message" id="finalMessage">
+        <h3>You Are My Forever! ♾️</h3>
+
+        <div style="font-size:45px;margin:15px;">💗🌹💗</div>
+
+        <p>
+          If I could choose one person to meet
+          in every lifetime, I would choose you.
+
+          <br><br>
+
+          If I could write my favourite story,
+          it would always be our story.
+
+          <br><br>
+
+          Happy Anniversary, my love!
+
+          <br><br>
+
+          I LOVE YOU, VAINALI. ❤️
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h2>Forever & Always ♡</h2>
+  <p>Made with endless love for Vainali.</p>
+  <p>10 December 2026 | Our Special Day ❤️</p>
+  <p style="margin-top:20px;">One heart. One story. Endless memories. ♾️</p>
+</footer>
+
+<script>
+
+// Smooth scrolling
+function goTo(id) {
+  document.getElementById(id).scrollIntoView({
+    behavior: "smooth"
+  });
+  document.getElementById("navLinks").classList.remove("open");
+  document.getElementById("menuToggle").setAttribute(
+    "aria-expanded", "false"
+  );
+}
+
+// Mobile navigation
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.textContent = "☰";
+  });
+});
+
+// Scroll reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// Floating hearts
+function createHearts(amount = 1) {
+  for (let i = 0; i < amount; i++) {
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.textContent = ["💗", "💕", "❤️", "🌸", "💖"][
+      Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 22) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 9500);
+  }
+}
+
+let heartTimer = setInterval(() => createHearts(), 1800);
+
+// Countdown
+// Date uses the visitor's local device time.
+const anniversary = new Date(2026, 11, 10, 0, 0, 0);
+
+function updateCountdown() {
+  const now = new Date();
+  const difference = anniversary - now;
+
+  if (difference <= 0) {
+    document.getElementById("countdownNote").textContent =
+      "Happy Anniversary, Vainali! ❤️";
+
+    document.getElementById("countdownBoxes").innerHTML =
+      '<div class="time-card" style="grid-column:1/-1">' +
+      '<strong style="font-size:30px">Our Special Day! 💗</strong>' +
+      '<span>10 December 2026</span></div>';
+
+    clearInterval(countdownTimer);
+    return;
+  }
+
+  const days = Math.floor(difference / 86400000);
+  const hours = Math.floor((difference % 86400000) / 3600000);
+  const minutes = Math.floor((difference % 3600000) / 60000);
+  const seconds = Math.floor((difference % 60000) / 1000);
+
+  document.getElementById("days").textContent = days;
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+const countdownTimer = setInterval(updateCountdown, 1000);
+
+// Open love letter
+function openLetter() {
+  const letter = document.getElementById("letterContent");
+  const button = document.getElementById("letterButton");
+
+  const opening = letter.style.display !== "block";
+
+  letter.style.display = opening ? "block" : "none";
+  button.textContent = opening ? "Close My Letter ♡" : "Open My Letter 💗";
+
+  if (opening) {
+    createHearts(15);
+  }
+}
+
+// Surprise
+function showFinalMessage() {
+  document.getElementById("finalMessage").style.display = "block";
+
+  document.getElementById("surpriseButton").textContent =
+    "Surprise Revealed ❤️";
+
+  document.getElementById("surpriseButton").disabled = true;
+
+  createHearts(40);
+}
+
+
+
+</script>
+</body>
+</html>
